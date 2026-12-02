@@ -1,16 +1,20 @@
-## Steve Lai 賴昭榮
+## Steve Zhao-Rong Lai 賴昭榮
 
-把大型語言模型和 AI agent 做成真的能用的系統，也把它教給沒寫過程式的人。
+AI agent 工程師，台大資工博士。我習慣直接進到領域團隊裡（水處理、材料科學、機構行政、金融交易），把 agent 系統設計出來、在地端部署上線，並把評估機制一起做進去。
 
-台大資訊工程博士，現任 AI 資深工程師，同時是中央大學企業管理學系兼任助理教授、麥錫森智能科技創辦人兼執行長，曾任台灣金融研訓院講師。關注 AI agent、RAG（檢索增強生成）、地端模型部署，以及 AI 在金融領域的應用。
+現任 AI 資深工程師，負責機構內部 AI 助理的 agent 開發與地端 agentic RAG 服務，也用 AI agent 跟研究夥伴一起做研發。之前在 IBM Consulting 擔任資料科學家，為企業客戶評估 AI agent 平台；更早創辦並經營 AI 新創麥錫森智能科技四年。
 
-> Senior AI Engineer · PhD in Computer Science, National Taiwan University. I build LLM and agent systems (RAG, multi-agent pipelines, local LLM deployment) and teach them to beginners through university courses, online courses and a YouTube channel.
+> Hands-on AI agent engineer and solutions architect · Ph.D. in Computer Science, National Taiwan University. I embed with domain teams, design agent systems, and take them to production on-premises with evaluation built in. I also teach AI agents, from beginners to practitioners.
 
-### 現在在做
+[LinkedIn](https://www.linkedin.com/in/steve-zhao-rong-lai/) · [YouTube：不會寫程式 plusForm](https://www.youtube.com/@plusFormMathison) · [Hahow](https://hahow.in/@plusform) · [Udemy](https://www.udemy.com/user/steve-lai-2/)
 
-- **AI agent 跑的影片產線**：YouTube 頻道「[不會寫程式 plusForm](https://www.youtube.com/@plusFormMathison)」從選題查證、腳本、AI 配音、Remotion 動畫、配樂混音到上架排程，都由 Claude Code agent 執行，我負責方向與把關，已上架上百支影片（產線程式未公開）。
+### 個人專案
+
+- **AI agent 跑的影片產線**：YouTube 頻道「不會寫程式 plusForm」從選題查證、腳本、AI 配音、Remotion 動畫、配樂混音到上架排程，都由 Claude Code agent 執行，我負責方向與把關，已上架上百支影片（程式未公開）。
+- **期貨選擇權交易平台**：台指期搭配選擇權避險，回測與實盤共用同一套策略核心（FastAPI、Next.js、Docker），內建緊急平倉與保證金關卡；先寫規格與測試，約 300 個 PR 都經過 Claude Code＋Codex 雙 AI 審查與 CI 安全檢查才合併（程式未公開）。
 - **AI 時代的 Python 零基礎課**：整門免費公開，每課附作業與自動檢查 → [plusform-course](https://github.com/lzrong0203/plusform-course)
 - **多機器 agent 看板**：一個畫面看所有機器、所有帳號的 Claude Code session 與實驗紀錄 → [working-dashboard](https://github.com/lzrong0203/working-dashboard)
+- **FinRAG**：金融文件問答 RAG（OCR、CKIP 斷詞、LangChain），2024 AI CUP 進入前 25% → [FinRAG](https://github.com/lzrong0203/FinRAG)
 
 ### 開源貢獻
 
@@ -20,11 +24,22 @@
 
 ### 教學
 
-- 中央大學企管系「本地大型語言模型的實踐與應用」（2025 秋）→ [教材](https://github.com/lzrong0203/ncu_bm_llm_2025F)
+- 機構內 AI agent 培訓（2026 起）：課綱、講義與課程網站
+- 中央大學企管系兼任助理教授（2025/08–2026/01）：研究所課程「本地大型語言模型的實踐與應用」，涵蓋地端部署、LangChain、RAG、agent、LoRA 微調 → [教材](https://github.com/lzrong0203/ncu_bm_llm_2025F)
+- 台灣金融研訓院（2019–2024）：金融科技專業能力課程的 AI 模組講師，2022、2023 年受邀擔任菁英講師
+- Hahow 線上課程講師（2018–2025）：Python 與 LLM API 做金融分析、Python 資料分析、iOS 開發，學生 957 人（2025/03）
+- Udemy：LangChain 實作加速器（與 Eden Marco 合開的中文版）
+- 長庚大學資工系暑期實習指導（2022–2024）：金融 NLP 與 LLM 應用專題，指導的隊伍拿下 2022 年工學院競賽第二名
 - iSpan 資展國際「人工智慧大型語言模型實作應用班」→ [教材](https://github.com/lzrong0203/iSpan_LLM09)
-- Udemy：[LangChain 實作加速器](https://www.udemy.com/user/steve-lai-2/)（與 Eden Marco 合開的中文版）
-- Hahow：[撰股機器人：打造 Python 股票機器人、超快速 iOS 實用開發入門、跟著 PyPy 熊學 Python 輕鬆入門](https://hahow.in/@plusform)
+
+### 經歷與學歷
+
+- AI 資深工程師（2025/07–2025/11、2026/04–現在）
+- IBM Consulting 資料科學家（2025/12–2026/03）
+- 麥錫森智能科技 創辦人兼執行長（2021/02–2025/07）
+- 中央研究院資訊科技創新研究中心 研究助理（研發替代役，2014–2017）
+- 台灣大學資訊工程博士（2020）、中央大學資訊工程碩士（2009）、東吳大學商用數學學士
 
 ### 常用技術
 
-Python · PyTorch · LangChain · LangGraph · LlamaIndex · Ollama · FAISS／Chroma · FastAPI · CUDA · Claude Code · Remotion（TypeScript）
+Python · PyTorch · LangChain／LangGraph · DeepAgents · Hermes Agent · vLLM · Chroma · MCP · FastAPI · Docker · GitHub Actions · Claude Code · Codex

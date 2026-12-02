@@ -14,7 +14,7 @@ AI agent 工程師，台大資工博士。我習慣直接進到領域團隊裡�
 - **期貨選擇權交易平台**：台指期搭配選擇權避險，回測與實盤共用同一套策略核心（FastAPI、Next.js、Docker），內建緊急平倉與保證金關卡；先寫規格與測試，約 300 個 PR 都經過 Claude Code＋Codex 雙 AI 審查與 CI 安全檢查才合併（程式未公開）。
 - **AI 時代的 Python 零基礎課**：整門免費公開，每課附作業與自動檢查 → [plusform-course](https://github.com/lzrong0203/plusform-course)
 - **多機器 agent 看板**：一個畫面看所有機器、所有帳號的 Claude Code session 與實驗紀錄 → [working-dashboard](https://github.com/lzrong0203/working-dashboard)
-- **FinRAG**：金融文件問答 RAG（OCR、CKIP 斷詞、LangChain），2024 AI CUP 進入前 25% → [FinRAG](https://github.com/lzrong0203/FinRAG)
+- **FinRAG**：AI CUP 2024 金融文件問答 RAG（OCR、CKIP 斷詞、LangChain）→ [FinRAG](https://github.com/lzrong0203/FinRAG)
 
 ### 開源貢獻
 

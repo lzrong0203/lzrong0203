@@ -8,6 +8,16 @@ AI agent 工程師，台大資工博士。我習慣直接進到領域團隊裡�
 
 [LinkedIn](https://www.linkedin.com/in/steve-zhao-rong-lai/) · [YouTube：不會寫程式 plusForm](https://www.youtube.com/@plusFormMathison) · [Hahow](https://hahow.in/@plusform) · [Udemy](https://www.udemy.com/user/steve-lai-2/)
 
+### 工作上的系統（內部專案，細節不公開）
+
+- **機構內部 AI 助理**：agent 端主要開發者，處理常見問題、全站搜尋、請假與 IT 報修。用 Hermes Agent 搭配 skills 與 MCP server，每位使用者各自隔離，寫入資料前先跟使用者確認；全面上線前完成多人同時使用的擴充。
+- **地端 agentic RAG 服務**：主要開發者，針對不公開的專業技術文件做問答，已有研究單位實際在用。合併前要過 PR 檢查與 AI code review，每晚跑 A/B 測試；另外做了整批文件的搜尋模式，提高主題相關文件的召回率。
+- **AI 輔助材料研究**：帶 AI agent 跟材料科學家篩選金屬有機框架（MOF），用 agent 快速重現已發表的研究，之後改用有物理意義的特徵，並用實驗量測驗證模擬結果。
+- **Agent 框架評估**：對照 Hermes 與 LangChain 式的流程，查出品質差距出在答案生成、不在檢索，修正後較簡單的流程追平甚至超過 Hermes；結論都要先超過實測的 noise floor（雜訊範圍）才算數。
+- **雲端與地端模型對照**：比較雲端與地端模型驅動的 agent 自己完成模型訓練任務的能力。雲端版不靠人介入就勝過人工訓練的結果，地端版在多次人工介入後仍有明顯差距。
+- **開發流程**：把實驗預先註冊、noise floor 檢查、資料最小化這些做法整理成一套技能，Claude Code、Codex、Gemini CLI 都能用，已用在多個專案。
+- **文獻調查**：用 agent 協助完成兩份調查，主題是會自我改進的 LLM agent 與幾何 AI。
+
 ### 個人專案
 
 - **AI agent 跑的影片產線**：YouTube 頻道「不會寫程式 plusForm」從選題查證、腳本、AI 配音、Remotion 動畫、配樂混音到上架排程，都由 Claude Code agent 執行，我負責方向與把關，已上架上百支影片（程式未公開）。

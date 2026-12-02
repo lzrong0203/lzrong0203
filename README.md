@@ -1,10 +1,10 @@
 ## Steve Zhao-Rong Lai 賴昭榮
 
-AI agent 工程師，台大資工博士。我習慣直接進到領域團隊裡（水處理、材料科學、機構行政、金融交易），把 agent 系統設計出來、在地端部署上線，並把評估機制一起做進去。
+AI agent 工程師，台大資工博士。我的做法是跟領域團隊一起工作（水處理、材料科學、機構行政、金融交易），設計 agent 系統、部署到地端上線，上線時評估也一起建好。
 
-現任 AI 資深工程師，負責機構內部 AI 助理的 agent 開發與地端 agentic RAG 服務，也用 AI agent 跟研究夥伴一起做研發。之前在 IBM Consulting 擔任資料科學家，為企業客戶評估 AI agent 平台；更早創辦並經營 AI 新創麥錫森智能科技四年。
+現任 AI 資深工程師，做過的系統見下方「工作上的系統」。之前在 IBM Consulting 擔任資料科學家，為企業客戶評估 AI agent 平台；更早創辦並經營 AI 新創麥錫森智能科技四年。
 
-> Hands-on AI agent engineer and solutions architect · Ph.D. in Computer Science, National Taiwan University. I embed with domain teams, design agent systems, and take them to production on-premises with evaluation built in. I also teach AI agents, from beginners to practitioners.
+> Hands-on AI agent engineer and solutions architect · Ph.D. in Computer Science, National Taiwan University. I embed with domain teams, design agent systems, and take them to production on-premises with evaluation built in. I also teach LLMs and agents in university, institute-wide and online courses.
 
 [LinkedIn](https://www.linkedin.com/in/steve-zhao-rong-lai/) · [YouTube：不會寫程式 plusForm](https://www.youtube.com/@plusFormMathison) · [Hahow](https://hahow.in/@plusform) · [Udemy](https://www.udemy.com/user/steve-lai-2/)
 
@@ -20,16 +20,16 @@ AI agent 工程師，台大資工博士。我習慣直接進到領域團隊裡�
 
 ### 個人專案
 
-- **AI agent 跑的影片產線**：YouTube 頻道「不會寫程式 plusForm」從選題查證、腳本、AI 配音、Remotion 動畫、配樂混音到上架排程，都由 Claude Code agent 執行，我負責方向與把關，已上架上百支影片（程式未公開）。
-- **期貨選擇權交易平台**：台指期搭配選擇權避險，回測與實盤共用同一套策略核心（FastAPI、Next.js、Docker），內建緊急平倉與保證金關卡；先寫規格與測試，約 300 個 PR 都經過 Claude Code＋Codex 雙 AI 審查與 CI 安全檢查才合併（程式未公開）。
+- **YouTube 頻道「不會寫程式 plusForm」**：從選題查證、腳本、AI 配音、Remotion 動畫、配樂混音到上架排程，都由 Claude Code agent 執行，我負責方向與把關，已上架上百支影片（程式未公開）。
+- **台指期交易系統**：搭配選擇權避險，回測與實盤共用同一套策略核心（FastAPI、Next.js、Docker），保證金不夠就擋下新單，也有緊急平倉；先寫規格與測試，約 300 個 PR 都經過 Claude Code＋Codex 雙 AI 審查與 CI 安全檢查才合併（程式未公開）。
 - **AI 時代的 Python 零基礎課**：整門免費公開，每課附作業與自動檢查 → [plusform-course](https://github.com/lzrong0203/plusform-course)
-- **多機器 agent 看板**：一個畫面看所有機器、所有帳號的 Claude Code session 與實驗紀錄 → [working-dashboard](https://github.com/lzrong0203/working-dashboard)
+- **[working-dashboard](https://github.com/lzrong0203/working-dashboard)**：一個畫面看所有機器、所有帳號的 Claude Code session 與實驗紀錄
 - **FinRAG**：AI CUP 2024 金融文件問答 RAG（OCR、CKIP 斷詞、LangChain）→ [FinRAG](https://github.com/lzrong0203/FinRAG)
 
 ### 開源貢獻
 
-- [snurr-group/gRASPA](https://github.com/snurr-group/gRASPA)（Northwestern 大學 Snurr 研究室的 GPU 蒙地卡羅分子模擬程式）：回報重啟檔讀取器用到未初始化的座標（[#97](https://github.com/snurr-group/gRASPA/issues/97)，維護者已修正），追出從重啟檔接續模擬時能量漂移的成因（[#101](https://github.com/snurr-group/gRASPA/issues/101)），並送出跨週期邊界的防護修正，已合併（[#102](https://github.com/snurr-group/gRASPA/pull/102)）。
-- [tars3017/lie-diffuser-actor](https://github.com/tars3017/lie-diffuser-actor)（ICML 2026 論文的視覺語言動作模型程式）：回報 DiffusionHead 的語言 cross-attention 會跨樣本混用指令並送出修正（[#6](https://github.com/tars3017/lie-diffuser-actor/pull/6)），另補上評估程式缺的 import（[#8](https://github.com/tars3017/lie-diffuser-actor/pull/8)）。
+- [snurr-group/gRASPA](https://github.com/snurr-group/gRASPA)（Northwestern 大學 Snurr 研究室的 GPU 蒙地卡羅分子模擬程式）：回報讀取 restart 檔時會用到未初始化的座標（[#97](https://github.com/snurr-group/gRASPA/issues/97)，維護者已修正）；追出從 restart 檔接續模擬後能量漂移的原因：分子被存成跨過週期邊界（[#101](https://github.com/snurr-group/gRASPA/issues/101)）；送出修正，旋轉與插入分子時不再把跨邊界的分子拉變形，已合併（[#102](https://github.com/snurr-group/gRASPA/pull/102)）。
+- [tars3017/lie-diffuser-actor](https://github.com/tars3017/lie-diffuser-actor)（ICML 2026 論文的 VLA（視覺－語言－動作）機器人策略程式）：回報 DiffusionHead 的語言 cross-attention 會跨樣本混用指令並送出修正（[#6](https://github.com/tars3017/lie-diffuser-actor/pull/6)），另補上評估程式缺的 import（[#8](https://github.com/tars3017/lie-diffuser-actor/pull/8)）。
 - [PaSympa/discord-mcp](https://github.com/PaSympa/discord-mcp)（Discord 的 MCP server）：回報論壇討論串無法編輯訊息，v1.6.0 已修正（[#17](https://github.com/PaSympa/discord-mcp/issues/17)）。
 
 ### 教學
@@ -45,7 +45,7 @@ AI agent 工程師，台大資工博士。我習慣直接進到領域團隊裡�
 
 ### 經歷與學歷
 
-- AI 資深工程師（2025/07–2025/11、2026/04–現在）
+- AI 資深工程師（2025/07–2025/11、2026/04 至今）
 - IBM Consulting 資料科學家（2025/12–2026/03）
 - 麥錫森智能科技 創辦人兼執行長（2021/02–2025/07）
 - 中央研究院資訊科技創新研究中心 研究助理（研發替代役，2014–2017）
